@@ -1,0 +1,1 @@
+# localAI_Intel_NPU
